@@ -45,3 +45,5 @@ process isolation. Open questions are in [FIELD_SPEC.md](FIELD_SPEC.md),
 sources in [PROVENANCE.md](PROVENANCE.md), obligations in
 [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md), and the next step in
 [AGENT_HANDOFF.md](AGENT_HANDOFF.md).
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
